@@ -2,37 +2,80 @@
 ## Documentation for all of JareBot's commands!
 
 ### Help & Info
-**j!info**
+**j!info**  
+Embeds the server synopsis, giveaway information, and icon in the chat.
 
-**j!rules**
+**j!rules**  
+Lists the server's rules.
 ***
 
 ### Roles
-**j!listroles**
+**j!listroles**  
+Lists all of the server's self-assignable roles as well as their descriptions.
 
-**j!addrole**
+**j!addrole**  
+Adds the inputted role to you.
 
-**j!removerole
+**j!removerole**  
+Removes the inputted role to you.
 ***
 
 ### Pancakes
-**j!leaderboard/j!lb**
+**j!balance**  
+Lists your current balance so you can check how broke you are.
 
-**j!order [amount]**
+**j!daily/dailies**  
+Deposits your daily allowance into your account!
 
-**j!pancakes**
+**j!baited**  
+Roll 1:3 odds to either triple your balance or set it back to zero...go on, do it, you won't.
+***
+
+### Pancakes
+**j!leaderboard/j!lb**  
+Lists the top ten pancake buyers, aka how much is Jess ahead by now?
+
+**j!order [amount]**  
+Allows you to order the rare commodity pancakes! Leaving the [amount] argument blank will purchase one stack of pancakes, whereas inputting a number such as sixteen will allow you to purchase sixteen stacks of pancakes! Additionally, the '**j!orderall** command will order the maximum amount of pancakes you current balance will allow.
+
+**j!pancakes**  
+Shows you how many pancakes you have so that you can calculate how long it'll take to pass Jess on the leaderboard...and then still lose to her.
 ***
 
 ### Fun
-**j!coinflip**
+**j!coinflip**  
+Flips a coin!
 
-**j!fight**
+**j!fight**  
+Hmph! I challenge thee to a contest of fisticuffs!
 
+**j!bored**  
+Embeds some fun flash games to play in the chat.
+
+**j!music**  
+Embeds Jared's many, many, many playlists into the chat.
+
+**j!sleep**  
+Tell someone to go to bed!
+
+**j!hug**  
+Hug someone!
+
+**j!love**  
+Tell someone that you love them!
 ***
 
-### Help & Info
-**j!info**
+### Miscellaneous Commands
+**j!suggest [input]**  
+Send a suggestion/complaint into Jared's suggestion box!
 
-**j!rules**
+**j!link**  
+Sends an invite link for the diner into the chat.
+
+**j!ping**  
+Reports the bot ping.
+
+**j!uptime**  
+Reports the bot uptime.
 ***
 
