@@ -3,7 +3,7 @@
 
 ### Help & Info
 **j!info**  
-Embeds the server synopsis, giveaway information, and icon in the chat.
+Embeds bot information into the chat.
 
 **j!rules**  
 Lists the server's rules.
