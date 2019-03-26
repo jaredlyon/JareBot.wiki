@@ -43,6 +43,9 @@ Shows you how many pancakes you have so that you can calculate how long it'll ta
 ***
 
 ### Fun
+**j!blackjack**
+I deal, you bet. The rules are simple: it's no limits classic Blackjack without splits or doubles. Beat my hand and you win 2x your bet. Match it and you keep your money. Lose to it and I pocket your money.
+
 **j!coinflip**  
 Flips a coin!
 
