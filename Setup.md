@@ -1,0 +1,5 @@
+### Setup:
+Make a copy of `config-example.json` named `config.json` and fill in the needed values. You'll also need the latest `node.js`, `rethinkdbdash`, and `discord.js` packages installed. You can find instructions on how to install and compile a RethinkDB server here: https://rethinkdb.com/. The current bot version was built to link with a server hosted on an external machine that runs Debian 9.
+
+### Initializing the Database:
+Once both the bot and RethinkDB are running, verify that the bot has successfully connected to the server and verified the entirety of the table pool. Once complete, run the `dbinit` command in all servers that the bot is in; this will create the user accounts for the guilds. However, this command will not function properly if any of the database tables have not been initialized or connected to properly.
