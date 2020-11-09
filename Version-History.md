@@ -1,9 +1,13 @@
 ### Last Update:
+**8.2.3**
+- Added approve.js catch for members that were already approved
+- Fixed an issue with ban.js
+
+### Past Updates:
 **8.2.2**
 - Minor bug fixes
 - Updated info.js for upcoming wiki rewrite
 
-### Past Updates:
 **8.2.1**
 - Cleaned up and optimized the fishing modules
 
@@ -74,8 +78,7 @@
 - Added currency statistics module & added inserts to all associated commands
 
 **5.2.4**
-- Updated info embed
-- Updated help embed
+- Updated help & info modules
 - Rewrote order module
 - Rewrote bet initialization portion of the blackjack module
 - Added j!esus command
