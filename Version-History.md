@@ -1,9 +1,16 @@
 ### Last Update:
+**8.2.4**
+- Minor database upgrades
+- Updated self-assignable roles
+- Added nice.js
+- approve.js bug fix
+- ban.js bug fix
+
+### Past Updates:
 **8.2.3**
 - Added approve.js catch for members that were already approved
 - Fixed an issue with ban.js
 
-### Past Updates:
 **8.2.2**
 - Minor bug fixes
 - Updated info.js for upcoming wiki rewrite
